@@ -1,0 +1,40 @@
+.stat-card-custom {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 22px;
+  padding: 24px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.stat-card-custom:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-neon);
+  transition: 0.3s;
+}
+
+.stat-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 18px;
+  background: rgba(124, 58, 237, 0.2);
+  display: grid;
+  place-items: center;
+  font-size: 28px;
+}
+
+.stat-card-custom p {
+  color: var(--text-muted);
+}
+
+.stat-card-custom h2 {
+  margin: 6px 0;
+  font-size: 30px;
+}
+
+.stat-card-custom span {
+  color: var(--text-secondary);
+  font-size: 14px;
+}

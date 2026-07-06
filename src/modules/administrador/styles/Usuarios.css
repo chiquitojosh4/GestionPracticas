@@ -1,0 +1,162 @@
+.usuarios-page {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.usuarios-header {
+  background: linear-gradient(135deg, #1e293b, #312e81);
+  border: 1px solid var(--border-color);
+  border-radius: 24px;
+  padding: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: var(--shadow-card);
+}
+
+.usuarios-header p {
+  color: var(--neon);
+  font-weight: 700;
+}
+
+.usuarios-header h1 {
+  font-size: 40px;
+  margin: 8px 0;
+}
+
+.usuarios-header span {
+  color: var(--text-secondary);
+}
+
+.usuarios-header button {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 13px 20px;
+  border-radius: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.usuarios-table-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 24px;
+  padding: 26px;
+  box-shadow: var(--shadow-card);
+}
+
+.usuarios-table-card table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.usuarios-table-card th,
+.usuarios-table-card td {
+  padding: 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.usuarios-table-card th {
+  color: var(--neon);
+}
+
+.usuarios-table-card td {
+  color: var(--text-secondary);
+}
+
+.badge {
+  background: rgba(34, 197, 94, 0.18);
+  color: var(--success);
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: 700;
+}
+
+.usuarios-tools {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 18px;
+  padding: 18px;
+}
+
+.usuarios-tools input {
+  width: 100%;
+  background: #111827;
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  padding: 14px;
+  border-radius: 14px;
+  outline: none;
+}
+
+.delete-btn {
+  background: rgba(239, 68, 68, 0.18);
+  color: #fecaca;
+  border: 1px solid rgba(239, 68, 68, 0.4);
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.modal-bg {
+  position: fixed;
+  inset: 0;
+  background: rgba(2, 6, 23, 0.78);
+  display: grid;
+  place-items: center;
+  z-index: 100;
+}
+
+.modal-card {
+  width: 430px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 24px;
+  padding: 28px;
+  box-shadow: var(--shadow-card);
+}
+
+.modal-card h2 {
+  margin-bottom: 18px;
+}
+
+.modal-card input,
+.modal-card select {
+  width: 100%;
+  background: #111827;
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  padding: 13px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  outline: none;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.modal-actions button {
+  flex: 1;
+  border: none;
+  padding: 12px;
+  border-radius: 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.modal-actions button:first-child {
+  background: #334155;
+  color: white;
+}
+
+.modal-actions button:last-child {
+  background: var(--primary);
+  color: white;
+}

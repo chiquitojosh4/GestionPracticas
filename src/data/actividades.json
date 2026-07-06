@@ -1,0 +1,19 @@
+[
+    {
+        "id":1,
+        "estudiante":1,
+        "titulo":"Diseño de interfaz",
+        "horas":4,
+        "estado":"Aprobado",
+        "progreso":100
+    },
+
+    {
+        "id":2,
+        "estudiante":1,
+        "titulo":"Documentación del sistema",
+        "horas":3,
+        "estado":"Pendiente",
+        "progreso":65
+    }
+]

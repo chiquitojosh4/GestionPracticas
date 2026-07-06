@@ -1,0 +1,72 @@
+.asignaciones-page {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.asignaciones-header {
+  background: linear-gradient(135deg, #1e293b, #581c87);
+  border: 1px solid var(--border-color);
+  border-radius: 24px;
+  padding: 34px;
+  box-shadow: var(--shadow-card);
+}
+
+.asignaciones-header p {
+  color: var(--neon);
+  font-weight: 700;
+}
+
+.asignaciones-header h1 {
+  font-size: 42px;
+  margin: 8px 0;
+}
+
+.asignaciones-header span {
+  color: var(--text-secondary);
+}
+
+.asignaciones-table-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 24px;
+  padding: 26px;
+  box-shadow: var(--shadow-card);
+}
+
+.asignaciones-table-card table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.asignaciones-table-card th,
+.asignaciones-table-card td {
+  padding: 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.asignaciones-table-card th {
+  color: var(--neon);
+}
+
+.asignaciones-table-card td {
+  color: var(--text-secondary);
+}
+
+.asignaciones-table-card select {
+  background: #111827;
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  padding: 10px;
+  border-radius: 12px;
+  outline: none;
+}
+
+.docente-badge {
+  background: rgba(34, 211, 238, 0.18);
+  color: var(--neon);
+  padding: 7px 12px;
+  border-radius: 18px;
+  font-weight: 700;
+}

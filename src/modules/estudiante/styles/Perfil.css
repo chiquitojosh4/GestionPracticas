@@ -1,0 +1,78 @@
+.perfil-page {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.perfil-header {
+  background: linear-gradient(135deg, #1e293b, #312e81);
+  border: 1px solid var(--border-color);
+  border-radius: 24px;
+  padding: 34px;
+  box-shadow: var(--shadow-card);
+}
+
+.perfil-header p {
+  color: var(--neon);
+  font-weight: 700;
+}
+
+.perfil-header h1 {
+  font-size: 42px;
+  margin: 8px 0;
+}
+
+.perfil-header span {
+  color: var(--text-secondary);
+}
+
+.perfil-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 24px;
+  padding: 30px;
+  box-shadow: var(--shadow-card);
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.perfil-avatar {
+  width: 160px;
+  height: 160px;
+  border-radius: 35px;
+  background: linear-gradient(135deg, var(--primary), var(--neon));
+  display: grid;
+  place-items: center;
+  font-size: 48px;
+  font-weight: 900;
+  margin: auto;
+  box-shadow: var(--shadow-neon);
+}
+
+.perfil-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.perfil-form input {
+  background: #111827;
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  padding: 14px;
+  border-radius: 14px;
+  outline: none;
+}
+
+.perfil-form button {
+  grid-column: span 2;
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 14px;
+  font-weight: 800;
+  cursor: pointer;
+}

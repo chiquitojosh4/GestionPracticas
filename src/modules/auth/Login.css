@@ -1,0 +1,146 @@
+.login-page{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    position:relative;
+}
+
+.login-page::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(5,10,25,.72);
+
+    backdrop-filter:blur(3px);
+
+}
+
+.login-card{
+
+    position:relative;
+
+    z-index:10;
+
+    width:440px;
+
+    padding:40px;
+
+    border-radius:24px;
+
+    background:rgba(20,25,45,.75);
+
+    border:1px solid rgba(255,255,255,.10);
+
+    backdrop-filter:blur(18px);
+
+    box-shadow:0 0 40px rgba(0,0,0,.45);
+
+}
+
+.login-card h1{
+
+    text-align:center;
+
+    color:#36d7ff;
+
+    font-size:42px;
+
+    margin-bottom:8px;
+
+}
+
+.login-card p{
+
+    text-align:center;
+
+    color:#d7d7d7;
+
+    margin-bottom:25px;
+
+    line-height:1.5;
+
+}
+
+.login-card input{
+
+    width:100%;
+
+    padding:14px;
+
+    margin-bottom:16px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:#0f172a;
+
+    color:white;
+
+    font-size:15px;
+
+}
+
+.login-card input:focus{
+
+    outline:none;
+
+    border:1px solid #38bdf8;
+
+}
+
+.login-card button{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:linear-gradient(90deg,#7c3aed,#2563eb);
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.login-card button:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:0 0 20px rgba(124,58,237,.45);
+
+}
+
+.login-card span{
+
+    display:block;
+
+    text-align:center;
+
+    margin-top:20px;
+
+    color:#b9b9b9;
+
+    font-size:13px;
+
+}

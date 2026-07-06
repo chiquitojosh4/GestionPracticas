@@ -1,0 +1,11 @@
+[
+    {
+        "id":1,
+        "nombre":"Jean Chiquito",
+        "empresa":1,
+        "docente":1,
+        "horas":180,
+        "horasTotales":240,
+        "estado":"Activo"
+    }
+]

@@ -1,0 +1,22 @@
+{
+  "estudiante": [
+    { "nombre": "Dashboard", "ruta": "/estudiante" },
+    { "nombre": "Actividades", "ruta": "/estudiante/actividades" },
+    { "nombre": "Empresa", "ruta": "/estudiante/empresa" },
+    { "nombre": "Documentos", "ruta": "/estudiante/documentos" },
+    { "nombre": "Perfil", "ruta": "/estudiante/perfil" }
+  ],
+  "docente": [
+    { "nombre": "Dashboard", "ruta": "/docente" },
+    { "nombre": "Estudiantes", "ruta": "/docente/estudiantes" },
+    { "nombre": "Evaluaciones", "ruta": "/docente/evaluaciones" },
+    { "nombre": "Reportes", "ruta": "/docente/reportes" }
+  ],
+  "administrador": [
+    { "nombre": "Dashboard", "ruta": "/administrador" },
+    { "nombre": "Usuarios", "ruta": "/usuarios" },
+    { "nombre": "Empresas", "ruta": "/empresas" },
+    { "nombre": "Asignaciones", "ruta": "/asignaciones" },
+    { "nombre": "Reportes", "ruta": "/admin/reportes" }
+  ]
+}

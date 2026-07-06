@@ -1,0 +1,8 @@
+[
+    {
+        "id":1,
+        "nombre":"María Zambrano",
+        "correo":"maria@uleam.edu.ec",
+        "estudiantes":[1]
+    }
+]

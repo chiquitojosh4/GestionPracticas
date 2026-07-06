@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "nombre": "Jean",
+    "apellido": "Chiquito",
+    "correo": "jean.chiquito@live.uleam.edu.ec",
+    "clave": "123456",
+    "rol": "estudiante"
+  },
+  {
+    "id": 2,
+    "nombre": "María",
+    "apellido": "Zambrano",
+    "correo": "maria.zambrano@uleam.edu.ec",
+    "clave": "123456",
+    "rol": "docente"
+  },
+  {
+    "id": 3,
+    "nombre": "Administrador",
+    "apellido": "General",
+    "correo": "admin@uleam.edu.ec",
+    "clave": "admin123",
+    "rol": "administrador"
+  }
+]

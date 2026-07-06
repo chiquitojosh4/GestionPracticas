@@ -1,0 +1,15 @@
+[
+    {
+        "id":1,
+        "nombre":"TechNova S.A.",
+        "direccion":"Manta",
+        "tutor":"Ing. Carlos Mendoza"
+    },
+
+    {
+        "id":2,
+        "nombre":"SoftSolutions",
+        "direccion":"Portoviejo",
+        "tutor":"Ing. Ana López"
+    }
+]

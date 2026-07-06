@@ -1,0 +1,99 @@
+.docente-page {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.docente-hero {
+  background: linear-gradient(135deg, #1e293b, #14532d);
+  border: 1px solid var(--border-color);
+  border-radius: 24px;
+  padding: 34px;
+  box-shadow: var(--shadow-card);
+}
+
+.docente-hero p {
+  color: var(--neon);
+  font-weight: 700;
+}
+
+.docente-hero h1 {
+  font-size: 42px;
+  margin: 8px 0;
+}
+
+.docente-hero span {
+  color: var(--text-secondary);
+}
+
+.docente-table-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 24px;
+  padding: 26px;
+  box-shadow: var(--shadow-card);
+}
+
+.docente-table-card table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.docente-table-card th,
+.docente-table-card td {
+  padding: 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.docente-table-card th {
+  color: var(--neon);
+}
+
+.docente-table-card td {
+  color: var(--text-secondary);
+}
+
+.docente-table-card select {
+  background: #111827;
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  padding: 10px;
+  border-radius: 12px;
+  outline: none;
+}
+
+.empresa-badge {
+  background: rgba(124, 58, 237, 0.22);
+  color: #c4b5fd;
+  padding: 7px 12px;
+  border-radius: 18px;
+  font-weight: 700;
+}
+.docente-table-card h2 {
+  margin-bottom: 18px;
+}
+
+.acciones-docente {
+  display: flex;
+  gap: 10px;
+}
+
+.aprobar-btn,
+.rechazar-btn {
+  border: none;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.aprobar-btn {
+  background: rgba(34, 197, 94, 0.2);
+  color: var(--success);
+}
+
+.rechazar-btn {
+  background: rgba(239, 68, 68, 0.2);
+  color: #fca5a5;
+}
